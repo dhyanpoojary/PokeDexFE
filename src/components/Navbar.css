@@ -1,0 +1,57 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: rgba(247, 196, 236, 0.75);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.navbar.winter-navbar {
+  background: rgba(15, 32, 39, 0.75);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-right a {
+  cursor: pointer;
+  font-weight: 500;
+  color: #645462;
+  transition: color 0.3s ease;
+}
+
+.nav-right a:hover {
+  color: #d42f81;
+}
+
+.winter-navbar .nav-right a {
+  color: #b2ebf2;
+}
+
+.winter-navbar .nav-right a:hover {
+  color: #ffffff;
+}
+
+
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+}
+
+.winter-navbar .theme-toggle {
+  background: rgba(255, 255, 255, 0.18);
+  color: #e0f7fa;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
