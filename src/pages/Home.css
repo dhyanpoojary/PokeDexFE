@@ -268,3 +268,206 @@ body {
 .home-page.winter .error-text {
     color: #ffab91;
 }
+.chat-box {
+  margin-top: 20px;
+  height: 360px;
+  width: 100%;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+/* Sakura Theme */
+.home-page.sakura .chat-box {
+  background: rgba(255, 240, 245, 0.55);
+  border: 1px solid rgba(255, 130, 170, 0.45);
+  box-shadow: 0 8px 24px rgba(255, 105, 155, 0.15);
+}
+
+/* Winter Theme */
+.home-page.winter .chat-box {
+  background: rgba(220, 240, 255, 0.15);
+  border: 1px solid rgba(150, 210, 255, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 140, 255, 0.15);
+}
+
+/* Messages Area */
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Custom sleek scrollbar */
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+}
+
+.home-page.sakura .chat-messages::-webkit-scrollbar-thumb {
+  background: rgba(255, 110, 160, 0.45);
+}
+
+.home-page.winter .chat-messages::-webkit-scrollbar-thumb {
+  background: rgba(110, 185, 255, 0.45);
+}
+
+/* Message Rows */
+.chat-row {
+  display: flex;
+  flex-direction: column;
+  max-width: 80%;
+}
+
+.chat-row.sent {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat-row.received {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat-sender {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 3px;
+  opacity: 0.8;
+}
+
+.home-page.sakura .chat-sender {
+  color: #8a2c52;
+}
+
+.home-page.winter .chat-sender {
+  color: #b8dcff;
+}
+
+/* Bubbles */
+.chat-bubble {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Sakura Bubbles */
+.home-page.sakura .chat-bubble.sent {
+  background: linear-gradient(135deg, #ff6b9d, #ff8fb8);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.home-page.sakura .chat-bubble.received {
+  background: rgba(255, 255, 255, 0.85);
+  color: #4a1c30;
+  border-bottom-left-radius: 4px;
+}
+
+/* Winter Bubbles */
+.home-page.winter .chat-bubble.sent {
+  background: linear-gradient(135deg, #2b8cff, #5db0ff);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.home-page.winter .chat-bubble.received {
+  background: rgba(20, 45, 75, 0.75);
+  color: #eef6ff;
+  border-bottom-left-radius: 4px;
+}
+
+/* Input Area */
+.chat-input-area {
+  padding: 10px 12px;
+}
+
+.home-page.sakura .chat-input-area {
+  background: rgba(255, 225, 236, 0.65);
+  border-top: 1px solid rgba(255, 130, 170, 0.35);
+}
+
+.home-page.winter .chat-input-area {
+  background: rgba(15, 35, 60, 0.55);
+  border-top: 1px solid rgba(150, 210, 255, 0.25);
+}
+
+.chat-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-page.sakura .chat-input {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 130, 170, 0.5);
+  color: #4a1c30;
+}
+
+.home-page.winter .chat-input {
+  background: rgba(10, 25, 45, 0.7);
+  border: 1px solid rgba(150, 210, 255, 0.35);
+  color: #eef6ff;
+}
+
+.home-page.sakura .chat-input::placeholder {
+  color: #b56584;
+}
+
+.home-page.winter .chat-input::placeholder {
+  color: #7ea8d1;
+}
+
+/* Send Button */
+.send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.home-page.sakura .send-btn {
+  background: linear-gradient(135deg, #ff5e94, #ff85b2);
+}
+
+.home-page.winter .send-btn {
+  background: linear-gradient(135deg, #2b8cff, #5db0ff);
+}
+
+.send-btn:hover {
+  transform: scale(1.08);
+  filter: brightness(1.08);
+}
+
+.send-btn:active {
+  transform: scale(0.96);
+}

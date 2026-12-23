@@ -15,6 +15,12 @@ function Navbar({ theme, toggleTheme }) {
     className="title-icon"
   />
       </h1>
+      <a href="/" className="nav-link">
+        Pokedex
+      </a>
+      <a href="/signup" className="nav-link">
+        PokeChat
+      </a>
 
       <div className="nav-right">
         <button onClick={toggleTheme} className="theme-toggle">
